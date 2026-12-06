@@ -1,0 +1,119 @@
+{
+  "entity.cougar.idle": {
+    "subtitle": "subtitles.forest_pets.cougar.idle",
+    "sounds": [
+      {
+        "name": "forest_pets:cougar_idle1",
+        "stream": false
+      },
+      {
+        "name": "forest_pets:cougar_idle2",
+        "stream": false
+      },
+      {
+        "name": "forest_pets:cougar_idle3",
+        "stream": false
+      },
+      {
+        "name": "forest_pets:cougar_idle4",
+        "stream": false
+      }
+    ]
+  },
+  "entity.cougar.purr": {
+    "subtitle": "subtitles.forest_pets.cougar.purr",
+    "sounds": [
+      {
+        "name": "forest_pets:cougar_purr",
+        "stream": false
+      }
+    ]
+  },
+  "entity.beaver.death": {
+    "subtitle": "subtitles.forest_pets.beaver.death",
+    "sounds": [
+      {
+        "name": "forest_pets:beaver_death",
+        "stream": false
+      }
+    ]
+  },
+  "entity.beaver.hurt": {
+    "subtitle": "subtitles.forest_pets.beaver.hurt",
+    "sounds": [
+      {
+        "name": "forest_pets:beaver_hurt",
+        "stream": false
+      }
+    ]
+  },
+  "entity.beaver.idle": {
+    "subtitle": "subtitles.forest_pets.beaver.idle",
+    "sounds": [
+      {
+        "name": "forest_pets:beaver_idle1",
+        "stream": false
+      },
+      {
+        "name": "forest_pets:beaver_idle2",
+        "stream": false
+      },
+      {
+        "name": "forest_pets:beaver_idle3",
+        "stream": false
+      }
+    ]
+  },
+  "entity.cougar.death": {
+    "subtitle": "subtitles.forest_pets.cougar.death",
+    "sounds": [
+      {
+        "name": "forest_pets:cougar_death",
+        "stream": false
+      }
+    ]
+  },
+  "entity.cougar.bite": {
+    "subtitle": "subtitles.forest_pets.cougar.bite",
+    "sounds": [
+      {
+        "name": "forest_pets:cougar_bite",
+        "stream": false
+      }
+    ]
+  },
+  "entity.cougar.hurt": {
+    "subtitle": "subtitles.forest_pets.cougar.hurt",
+    "sounds": [
+      {
+        "name": "forest_pets:cougar_hurt1",
+        "stream": false
+      },
+      {
+        "name": "forest_pets:cougar_hurt2",
+        "stream": false
+      },
+      {
+        "name": "forest_pets:cougar_hurt3",
+        "stream": false
+      }
+    ]
+  },
+  "entity.timber_wolf.idle": {
+    "subtitle": "subtitles.forest_pets.timber_wolf.idle",
+    "sounds": [
+      {
+        "name": "forest_pets:timber_wolf_idle1",
+        "stream": false
+      },
+      {
+        "name": "forest_pets:timber_wolf_idle2",
+        "stream": false
+      },
+      {
+        "name": "forest_pets:timber_wolf_idle3",
+        "stream": false
+      }
+    ]
+  }
+}

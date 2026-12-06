@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "forest_pets"
+version = "1.0.0"
+displayName = "Forest Pets"
+description = '''
+Castor, lobo y puma. El castor y el lobo se pueden domesticar como mascotas.
+Beaver, timber wolf and cougar. The beaver and wolf can be tamed as pets.
+'''
+logoFile = "logo.png"
+
+[[dependencies.forest_pets]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.65,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.forest_pets]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.forest_pets]]
+modId = "geckolib"
+type = "required"
+versionRange = "[4.7,5)"
+ordering = "NONE"
+side = "BOTH"

@@ -1,0 +1,17 @@
+{
+  "entity.forest_pets.beaver": "Castor",
+  "entity.forest_pets.timber_wolf": "Lobo gris",
+  "entity.forest_pets.cougar": "Puma",
+  "item.forest_pets.beaver_spawn_egg": "Huevo generador de castor",
+  "item.forest_pets.timber_wolf_spawn_egg": "Huevo generador de lobo gris",
+  "item.forest_pets.cougar_spawn_egg": "Huevo generador de puma",
+  "subtitles.forest_pets.beaver.idle": "El castor chilla",
+  "subtitles.forest_pets.beaver.hurt": "El castor se lastima",
+  "subtitles.forest_pets.beaver.death": "El castor muere",
+  "subtitles.forest_pets.timber_wolf.idle": "El lobo aúlla",
+  "subtitles.forest_pets.cougar.idle": "El puma gruñe",
+  "subtitles.forest_pets.cougar.hurt": "El puma se lastima",
+  "subtitles.forest_pets.cougar.death": "El puma muere",
+  "subtitles.forest_pets.cougar.bite": "El puma muerde",
+  "subtitles.forest_pets.cougar.purr": "El puma ronronea"
+}

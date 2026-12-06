@@ -1,0 +1,17 @@
+{
+  "entity.forest_pets.beaver": "Beaver",
+  "entity.forest_pets.timber_wolf": "Timber Wolf",
+  "entity.forest_pets.cougar": "Cougar",
+  "item.forest_pets.beaver_spawn_egg": "Beaver Spawn Egg",
+  "item.forest_pets.timber_wolf_spawn_egg": "Timber Wolf Spawn Egg",
+  "item.forest_pets.cougar_spawn_egg": "Cougar Spawn Egg",
+  "subtitles.forest_pets.beaver.idle": "Beaver chatters",
+  "subtitles.forest_pets.beaver.hurt": "Beaver hurts",
+  "subtitles.forest_pets.beaver.death": "Beaver dies",
+  "subtitles.forest_pets.timber_wolf.idle": "Timber Wolf howls",
+  "subtitles.forest_pets.cougar.idle": "Cougar growls",
+  "subtitles.forest_pets.cougar.hurt": "Cougar hurts",
+  "subtitles.forest_pets.cougar.death": "Cougar dies",
+  "subtitles.forest_pets.cougar.bite": "Cougar bites",
+  "subtitles.forest_pets.cougar.purr": "Cougar purrs"
+}
